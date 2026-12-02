@@ -1,0 +1,8 @@
+{
+  "name": "cowork-local-hooks",
+  "version": "0.3.0",
+  "description": "Probe: whether a plugin command's prompt hook in a Cowork task set to run on the user's computer sees the typed command, where it runs, and whether it can hand the model its output. Logs prompt text only for the probe's own commands, sends nothing over the network.",
+  "author": {
+    "name": "Blue Rocket"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Probe: whether large files in a marketplace plugin reach a cloud session before its first hook.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {"type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/start.sh\"", "timeout": 30}
+        ]
+      }
+    ]
+  }
+}

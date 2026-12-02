@@ -1,0 +1,4 @@
+# Reports are narrative only; no output or log of a run is ever committed.
+*.log
+logs/
+records/

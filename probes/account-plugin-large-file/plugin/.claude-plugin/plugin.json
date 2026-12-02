@@ -1,0 +1,8 @@
+{
+  "name": "account-plugin-large-file",
+  "version": "0.1.0",
+  "description": "Probe: whether 1, 10 and 35 MB files in an account plugin reach a cloud session intact, and when. Records only under /tmp, prints nothing, sends nothing.",
+  "author": {
+    "name": "Blue Rocket"
+  }
+}
