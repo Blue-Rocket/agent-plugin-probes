@@ -14,6 +14,11 @@
       "name": "cowork-local-hooks",
       "source": "./probes/cowork-local-hooks/plugin",
       "description": "Where a plugin's hooks run in a Cowork task set to run on the user's computer, what the prompt hook sees for a typed command, and whether a command's shell line runs."
+    },
+    {
+      "name": "sandbox-outbound-network",
+      "source": "./probes/sandbox-outbound-network/plugin",
+      "description": "What outbound network a plugin's process gets inside an agent app's sandbox: DNS, TCP to ports 443, 80 and 8080, HTTPS directly and through a proxy, and a WebSocket echo. Contacts only the public hosts its instructions list."
     }
   ]
 }

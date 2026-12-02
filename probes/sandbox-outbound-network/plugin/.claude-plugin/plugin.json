@@ -1,0 +1,8 @@
+{
+  "name": "sandbox-outbound-network",
+  "version": "0.1.0",
+  "description": "Probe: what outbound network a plugin's process gets inside an agent app's sandbox: DNS, TCP to 443, 80 and 8080, HTTPS direct and through a proxy, and a WebSocket echo. Contacts only the public hosts its instructions list, records proxy variables by name only, prints nothing into the session.",
+  "author": {
+    "name": "Blue Rocket"
+  }
+}

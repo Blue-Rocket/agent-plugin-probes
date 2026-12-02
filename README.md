@@ -32,6 +32,9 @@ A report describes only the release it names. A later release may behave differe
 - `cowork-local-hooks`: where a plugin's hooks run in a Cowork task set to run on the user's
   computer, what the prompt hook sees for a typed command, and whether a command's shell line
   runs.
+- `sandbox-outbound-network`: what outbound network a plugin's process gets inside an agent
+  app's sandbox: DNS, TCP to ports 443, 80 and 8080, HTTPS directly and through a proxy, and a
+  WebSocket echo.
 
 ## Running a probe
 
@@ -41,9 +44,10 @@ A report describes only the release it names. A later release may behave differe
 4. Remove the probe, and then the marketplace.
 
 **Warning: while a probe is installed, its hooks run in every session that loads it, not only
-the one you are testing in. Remove it as soon as the run is over.** The probes send nothing over
-the network, and write records only on the machine where their hooks run, but they still add a
-little work to every session until they are removed.
+the one you are testing in. Remove it as soon as the run is over.** The probes write records only
+on the machine where their hooks run, and send nothing over the network, except
+`sandbox-outbound-network`, which contacts the public hosts its instructions list. They still
+add a little work to every session until they are removed.
 
 ## Contributing
 

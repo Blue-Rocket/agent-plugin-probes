@@ -1,0 +1,12 @@
+{
+  "description": "Probe: what outbound network a plugin's process gets. The SessionStart hook starts the checks in the background and exits 0 at once, printing nothing.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {"type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/start.sh\"", "timeout": 10}
+        ]
+      }
+    ]
+  }
+}
